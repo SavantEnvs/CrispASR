@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-c2pa-verify
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-c2pa-verify/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-c2pa-verify
+    libfuzzer: true
+    timeout: 10

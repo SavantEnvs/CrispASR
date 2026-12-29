@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-session-open
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-session-open/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-session-open
+    libfuzzer: true
+    timeout: 30

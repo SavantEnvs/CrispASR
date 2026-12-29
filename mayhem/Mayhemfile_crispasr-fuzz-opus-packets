@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-opus-packets
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-opus-packets/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-opus-packets
+    libfuzzer: true
+    timeout: 10

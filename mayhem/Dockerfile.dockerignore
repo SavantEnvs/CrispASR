@@ -1,0 +1,5 @@
+# Used instead of upstream's root .dockerignore for mayhem/Dockerfile (BuildKit picks
+# <Dockerfile>.dockerignore first). Upstream's excludes .git and models/, but the commit
+# image must carry the full repo incl. .git history. Only local build trees are dropped.
+build/
+build-*/

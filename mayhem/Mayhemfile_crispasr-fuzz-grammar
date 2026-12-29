@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-grammar
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-grammar/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-grammar
+    libfuzzer: true
+    timeout: 10

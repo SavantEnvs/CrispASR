@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-whisper-model
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-whisper-model/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-whisper-model
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-truecaser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-truecaser/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-truecaser
+    libfuzzer: true
+    timeout: 10

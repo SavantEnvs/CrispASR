@@ -1,0 +1,9 @@
+project: savantenvs/CrispASR
+target: crispasr-fuzz-tokenizer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/crispasr-fuzz-tokenizer/testsuite
+cmds:
+  - cmd: /mayhem/crispasr-fuzz-tokenizer
+    libfuzzer: true
+    timeout: 10
